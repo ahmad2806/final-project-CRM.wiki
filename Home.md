@@ -8,10 +8,10 @@ The purpose of the project is to help http://jspca.org.il/ to mange all the data
 
 ### [Scrum Planing](https://github.com/ahmad2806/CRM_final_project/projects/1)
  
-### [Project Diary](https://github.com/ahmad2806/CRM_final_project/diary)
+### [Project Diary](https://github.com/ahmad2806/CRM_final_project/wiki/Dairy)
 
 
-### [project documents](https://github.com/ahmad2806/CRM_final_project/documents)
+### [project documents](https://github.com/ahmad2806/CRM_final_project/wiki/documents)
 
 
 
